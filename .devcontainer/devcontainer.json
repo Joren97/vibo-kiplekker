@@ -13,6 +13,7 @@
 				"astro-build.astro-vscode",
 				"GitHub.copilot",
 				"franciscoagustinr.ext-find-unused-imgs",
+				"sst-dev.opencode"
 			]
 		}
 	}

@@ -13,21 +13,20 @@ export const SITE = {
     purpose: "ten voordele van de bosklassen OV1",
     tagline: "Een heerlijke maaltijd voor een prachtig doel!",
     description:
-        "Geniet van een lekkere maaltijd en steun tegelijkertijd de bosklassen van onze leerlingen. Samen maken we er een smakelijk succes van!",
+        "Schuif gezellig mee aan tafel bij ons op school of geniet thuis van je afhaalmaaltijd. Met elke bestelling draag je bij aan onvergetelijke bosklassen voor onze OV1-leerlingen!",
 };
 
 export const EVENT_INFO = {
     datum: "Zondag 28 februari 2027",
-    locatie: TBD,
-    bestellenTot: TBD,
-    afhaalmoment: TBD,
+    locatie: "Vibo De Brem - Oude Arendonkse Baan 36, Oud-Turnhout",
+    bestellenTot: "Zondag 21 februari 2027",
+    afhaalmoment: "Zondag 28 februari 2027 tussen 10u00 en 12u00",
+    shiften: ["12u30", "14u30"],
 };
 
 /** Contact placeholders — replace once known. */
 export const CONTACT = {
-    email: "",
-    phone: "",
-    address: "",
+    email: "info@vibo-kiplekker.be",
 };
 
 export const NAV_LINKS = [

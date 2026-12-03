@@ -22,8 +22,8 @@ export const MENU_ITEMS: MenuItem[] = [
     {
         id: "halve-kip",
         name: "Halve kip",
-        description: "Een halve kip aan het spit, met krokante patatjes en appelmoes.",
-        price: "Prijs volgt",
+        description: "Een halve kip aan het spit, met verse kroketjes en appelmoes.",
+        price: "8 euro",
         image: halveKip,
         imageAlt: "Bord met een gebraden halve kip, frietjes, appelmoes en salade",
         tag: "De klassieker",
@@ -33,8 +33,8 @@ export const MENU_ITEMS: MenuItem[] = [
         id: "hele-kip",
         name: "Hele kip",
         description:
-            "Een volledige kip aan het spit, ook als afhaalkip. Ideaal om thuis met het hele gezin te delen.",
-        price: "Prijs volgt",
+            "Een volledige kip aan het spit, ook als afhaalkip. Maak een keuze uit onze verse slaatjes",
+        price: "15 euro",
         image: heleKip,
         imageAlt: "Hele gebraden kip in een pan met groenten, frietjes en salade",
         tag: "Om te delen",
@@ -43,7 +43,7 @@ export const MENU_ITEMS: MenuItem[] = [
     {
         id: "kindermenu",
         name: "Kindermenu",
-        description: "Een kleinere portie kip met patatjes en appelmoes, op maat van onze jongste smulpapen.",
+        description: "Kippenballetjes met kroketjes en appelmoes, op maat van onze jongste smulpapen.",
         price: "Prijs volgt",
         image: kindermenu,
         imageAlt: "Kinderbord met een kippenbout, frietjes, tomaatjes, komkommer en appelmoes",

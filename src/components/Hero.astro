@@ -1,5 +1,5 @@
 ---
-import { ArrowRight, MapPin, Clock } from "lucide-astro";
+import { ArrowRight, MapPin, Clock, Utensils } from "lucide-astro";
 
 import Kip from "./Kip.astro";
 import Wordmark from "./Wordmark.astro";
@@ -26,10 +26,6 @@ import { EVENT_INFO, ORDER_URL, SITE } from "../lib/site-config";
 
                     <p class="mt-[5%] font-display text-[clamp(1.35rem,5vw,2.6rem)] font-extrabold uppercase leading-none tracking-wide text-ink">
                         {EVENT_INFO.datum}
-                    </p>
-
-                    <p class="mt-[4%] font-hand text-[clamp(0.85rem,2.6vw,1.2rem)] uppercase tracking-[0.2em] text-ink/70">
-                        Bestellen via {SITE.website}
                     </p>
                 </div>
             </div>
@@ -59,8 +55,8 @@ import { EVENT_INFO, ORDER_URL, SITE } from "../lib/site-config";
 
             <div class="napkin relative rotate-[1.2deg] rounded-[1.75rem] p-7 md:p-10">
                 <h2 class="font-display text-[2.6rem] font-extrabold uppercase leading-[0.92] text-ink md:text-[3.4rem]">
-                    Een heerlijke maaltijd voor een&nbsp;
-                    <span class="text-primary">prachtig doel!</span>
+                    Kom en geniet van onze&nbsp;
+                    <span class="text-primary">kip aan het spit!</span>
                 </h2>
 
                 <p class="mt-5 text-lg leading-relaxed text-muted-foreground">
@@ -70,6 +66,12 @@ import { EVENT_INFO, ORDER_URL, SITE } from "../lib/site-config";
                 <!-- CTA buttons -->
                 <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                     <a
+                        href="#menu"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-ink px-8 py-4 font-display text-lg font-bold text-white transition-all hover:scale-[1.03] hover:opacity-90"
+                    >
+                        Ontdek het menu
+                    </a>
+                    <a
                         href={ORDER_URL}
                         rel="noopener"
                         class="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-4 font-display text-lg font-bold text-primary-foreground transition-all hover:scale-[1.03] hover:opacity-90"
@@ -77,17 +79,10 @@ import { EVENT_INFO, ORDER_URL, SITE } from "../lib/site-config";
                         Bestel je maaltijd
                         <ArrowRight class="size-5" />
                     </a>
-
-                    <a
-                        href="#menu"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-ink px-8 py-4 font-display text-lg font-bold text-white transition-all hover:scale-[1.03] hover:opacity-90"
-                    >
-                        Ontdek het menu
-                    </a>
                 </div>
 
                 <!-- Event information -->
-                <dl class="mt-8 grid gap-4 border-t-2 border-dashed border-ink/15 pt-6 sm:grid-cols-2">
+                <dl class="mt-8 grid gap-4 border-t-2 border-dashed border-ink/15 pt-6">
                     <div class="flex items-center gap-3">
                         <span class="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground">
                             <MapPin class="size-5" />
@@ -103,6 +98,21 @@ import { EVENT_INFO, ORDER_URL, SITE } from "../lib/site-config";
                         </div>
                     </div>
 
+                    <div class="flex items-center gap-3 sm:col-span-2">
+                        <span class="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground">
+                            <Utensils class="size-5" />
+                        </span>
+
+                        <div>
+                            <dt class="font-display text-sm font-semibold uppercase tracking-widest text-muted-foreground">
+                                Eetmomenten
+                            </dt>
+                            <dd class="font-display text-xl font-bold text-ink">
+                                {EVENT_INFO.shiften.join(" of ")}
+                            </dd>
+                        </div>
+                    </div>
+
                     <div class="flex items-center gap-3">
                         <span class="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground">
                             <Clock class="size-5" />
@@ -110,7 +120,7 @@ import { EVENT_INFO, ORDER_URL, SITE } from "../lib/site-config";
 
                         <div>
                             <dt class="font-display text-sm font-semibold uppercase tracking-widest text-muted-foreground">
-                                Bestellen tot
+                                Bestellen kan tot
                             </dt>
                             <dd class="font-display text-xl font-bold text-ink">
                                 {EVENT_INFO.bestellenTot}

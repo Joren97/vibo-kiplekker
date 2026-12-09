@@ -21,7 +21,7 @@ export const EVENT_INFO = {
     locatie: "Vibo De Brem - Oude Arendonkse Baan 36, Oud-Turnhout",
     bestellenTot: "Zondag 21 februari 2027",
     afhaalmoment: "Zondag 28 februari 2027 tussen 10u00 en 12u00",
-    shiften: ["12u30", "14u30"],
+    shiften: ["11u - 12u45", "13u15 - 15u"],
 };
 
 /** Contact placeholders — replace once known. */

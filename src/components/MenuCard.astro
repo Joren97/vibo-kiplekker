@@ -33,12 +33,16 @@ const { item } = Astro.props;
             </div>
 
             <span class="plate absolute -bottom-8 right-6 grid size-24 place-items-center p-4 text-center font-display font-extrabold uppercase leading-[0.95] text-primary">
-                {item.tag}
+                {item.price}
             </span>
         </div>
 
         <!-- Card content -->
         <div class="flex flex-1 flex-col p-6 pt-4">
+            {item.tag && (
+                <p class="font-hand text-xl text-primary">{item.tag}</p>
+            )}
+
             <h3 class="font-display text-4xl font-extrabold uppercase leading-none text-ink">
                 {item.name}
             </h3>

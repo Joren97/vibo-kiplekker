@@ -1,6 +1,6 @@
 import type { ImageMetadata } from "astro";
 import halveKip from "../assets/menu-halve-kip.webp";
-import heleKip from "../assets/menu-hele-kip.webp";
+import veggieMenu from "../assets/menu-veggie.webp";
 import kindermenu from "../assets/menu-kindermenu.webp";
 import type { KipName } from "../components/Kip.astro";
 
@@ -23,7 +23,7 @@ export const MENU_ITEMS: MenuItem[] = [
         id: "halve-kip",
         name: "Halve kip",
         description: "Een halve kip aan het spit, met verse kroketjes en appelmoes of saus.",
-        price: "18 euro",
+        price: "20 euro",
         image: halveKip,
         imageAlt: "Bord met een gebraden halve kip, frietjes, appelmoes en salade",
         tag: "De klassieker",
@@ -45,7 +45,7 @@ export const MENU_ITEMS: MenuItem[] = [
         description:
             "Veggieburger, met verse kroketjes en appelmoes of saus.",
         price: "18 euro",
-        image: heleKip,
+        image: veggieMenu,
         imageAlt: "Hele gebraden kip in een pan met groenten, frietjes en salade",
         tag: "Vegetarisch",
         peek: "kleur",
